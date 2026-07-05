@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.header{
+    width: 100%;
+    height: 12vh;
+    padding-left: 5em;
+    padding-right: 3em;
+    background-color: green;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    top: 0;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2em;
+    color: beige;
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5em;
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+a:hover{
+    text-decoration: overline;
+    color: beige;
+}
+#about{
+    padding-top: 8rem;
+    height: 140vh;
+    width: 100%;
+    background-color: beige;
+}
+.text{
+    width: 75%;
+    height: 75vh;
+     display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center; 
+    /* background-color: green; */
+    color: aliceblue;
+    text-align: justify;
+    color: maroon;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: large;
+}
+.list{
+    width: 50%;
+    height: auto;
+    background-color: green;
+    padding: 4em;
+}
+.text h1{
+    color: green;
+    text-align: center;
+}
+.image{
+    width: 50%;
+    height: 100%;
+    /* display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around; */
+    /* background-color: aqua; */
+}
+.image img{
+    width: 80%;
+    height: auto;
+}
+#menu{
+    width: 100%;
+    height: 130vh;
+    background-color: whitesmoke;
+    padding-top: 8rem;
+    padding-left: 20rem;
+    padding-right: 4rem;
+    font-size: large;
+    font-style: italic;
+} 
+#menu h1{
+    text-align: left;
+    color: maroon;
+    text-decoration: overline;
+}
+#form{
+    width: 100%;
+    height: 230vh;
+    background-color: beige;
+    padding-top: 8rem;
+    padding-left: 10rem;
+    padding-right: 8rem;
+}
+#form h2{
+    align-items: center;
+    color: green;
+    padding: 2em;
+    text-decoration: underline;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 75vh;
+    padding: 2em;
+    gap: 4em;
+}
+#contact{
+   width: 100%;
+    height: 12vh;
+    padding-left: 5em;
+    padding-right: 3em;
+    background-color: maroon;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    
+    
+} 
+.via{
+    color: black;
+}
+.socialmedia{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5em;
+}
+.menuhead{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding-right: 18rem;
+}

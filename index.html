@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Valley Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ---------------------------------------header--------------------------------------------- -->
+    <div class="header">
+        <div class="logo">
+            <img src="images/restaurant-logo.jpg" alt="green valley Logo" width="65px" height="65px">
+            <h1>GREEN VALLEY RESTAURANT.</h1>
+        </div>
+        <div class="links">
+             <a href="#about">About Us</a>
+              <a href="#menu">Menu</a>
+               <a href="#form">Reservation</a>
+               <a href="#contact">Contact Us</a>
+        </div>
+    </div>
+
+<!-- -----------------------------------------------/about/------------------------------------------- -->
+
+    <div id="about">
+        <div class="container">
+            <div class="text">
+            <h1>Green Valley Restaurant</h1> <br><br>
+            <p>Welcome to Green Valley Restaurant, where great food and good company come together. We serve</p> <br>
+            <p>fresh, flavorful dishes made with quality ingredients in a cozy, friendly atmosphere. Whether  </p> <br>
+            <p>you're joining us for a quick lunch or a relaxed dinner, every meal is made to feel like home."</p> <br>
+            <div class="list">
+                <h3>Our Services Offered Here</h3> <br>
+                <li>
+                <ul>Dine-In Service</ul> <br>
+                <ul>Takeout / Takeaway</ul> <br>
+                <ul>Catering & Private Events</ul> <br>
+                <ul>Online Ordering &  Pickup</ul> <br>
+            </li>
+            </div>
+        </div>
+        <div class="image">
+            <img src="images/restaurant.jpg" alt="restaurant">
+            <p>This is the polished restaurant interior</p>
+        </div>
+        </div>
+
+    </div>
+<!-- ------------------------------------------menu-----------------------------     -->
+
+    <div id="menu">
+        <div class="menuhead">
+            <img src="images/green plate.jpg" alt="greenplater" width="65px" height="65px">
+            <h1>Green Valley Menu</h1> <br>
+        </div>
+        <table border="2" cellpadding="50" cellspacing="5">
+            <!-- <caption>Our deluxe Menu</caption> -->
+            <tr>
+                
+                <td>Menu Name</td>
+                <td>Category</td>
+                <td>Price</td>
+                <td>Availability</td>
+            </tr>
+            <tr>
+                <td>Chicken Stew & Rice</td>
+                <td>Main meals</td>
+                <td>10,000</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Fish(Tilapia) & chips</td>
+                <td>Main meals</td>
+                <td>12,000</td>
+                <td>Limited</td>
+            </tr>
+            <tr>
+                <td>Chapati & Meat Stew</td>
+                <td>Main meals</td>
+                <td>7000</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Chips & Sausage</td>
+                <td>Fast Food</td>
+                <td>5000</td>
+                <td>Available</td>
+            </tr>
+        </table>
+    </div>
+<!-- --------------------------------------form-------------------------------------------     -->
+
+<div id="form">
+    <h2>RESERVATION FORM</h2>
+    <form action="#" method="post">
+        <table border="1" cellpadding="50" cellspacing="10">
+            
+            <tr>
+            <td><label for="Name">Customer Name:</label></td>
+            <td><input type="text" name="Name" id="Name"></td>
+        </tr>
+        <tr>
+            <td><label for="email">Email:</label></td>
+            <td><input type="email" name="email" id="email"></td>
+        </tr>
+        <tr>
+            <td><label for="phone">Phone Number:</label></td>
+            <td><input type="number" name="phone" id="phone"></td>
+        </tr>
+        <tr>
+            <td><label for="date">Date:</label></td>
+            <td><input type="date" name="date" id="date"></td>
+        </tr>
+        <tr>
+            <td><label for="time">Time:</label></td>
+            <td><input type="time" name="time" id="time"></td>
+        </tr>
+        <tr>
+            <td><label for="guests">Guests:</label></td>
+            <td><select name="guests" id="guests">
+                <option value="One">one</option>
+                <option value="Two">two</option>
+                <option value="Three">three</option>
+                <option value="Four">four</option>
+                <option value="Five">five</option>
+                <option value="Six">six</option>
+                <option value="Seven">seven</option>
+                <option value="Eight">eight</option>
+                <option value="Nine">nine</option>
+                <option value="Ten">ten</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Seating Perfernce"></label>Seating Prefernce:</td>
+            <td>
+                <i>Indoor</i> 
+                <input type="radio" value="Indoor" id="Indoor" name="Seating Prefernce"> <br>
+                <i>Outdoor</i> 
+                <input type="radio" value="oUTdoor" id="Outdoor" name="Seating Prefernce"> <br>
+            </td>
+        </tr>
+        <tr>
+            <td><label for="Additional Comments">Additional Comments:</label></td>
+            <td><textarea name="Additional Comments" id="Additional Comments" width="600px"></textarea></td>
+        </tr>
+        <tr>
+            <td><input type="submit" name="submit" id="submit" value="Send Message"></td>
+        </tr>
+        </table>
+    </form>
+</div>
+
+    <div id="contact">
+        <div class="via">
+            <h4>Contact us Via Our Social Media Pages: </h4> <br>
+        </div>
+        <div class="socialmedia">
+            <a href="#">Instagram</a> <br>
+            <a href="#">Whatsapp</a> <br>
+            <a href="#">Twitter X</a> <br>
+        </div>
+        <div>
+            Or you can call us on 0772245674 or 0745674567
+        </div>
+    </div>
+</body>
+</html>
